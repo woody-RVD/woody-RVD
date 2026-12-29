@@ -15,11 +15,11 @@ Trained a YOLO segmentation model, cut a training run from 12 hours to a few, an
 **[Stock price prediction platform](https://github.com/woody-RVD/stock-price-prediction-platform)** (capstone project, team of five)<br>
 Worked on the LSTM model and built the backend that runs the forecasts and saves them in MySQL, plus the main and account pages.
 
-**[Credit score classification](https://github.com/woody-RVD/credit-score-classification-spark)** (group project, team of four)<br>
-Cleaned 100,000 messy records with PySpark and trained the logistic regression and decision tree models.
-
 **[Real estate listing system](https://github.com/woody-RVD/real-estate-listing-system)** (group project, team of six)<br>
 Built the property search, the listing form, and the admin screens in Java, wrote JUnit tests, and set up the CI/CD pipeline.
+
+**[Credit score classification](https://github.com/woody-RVD/credit-score-classification-spark)** (group project, team of four)<br>
+Cleaned 100,000 messy records with PySpark and trained the logistic regression and decision tree models.
 
 ### Now
 
