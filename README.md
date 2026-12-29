@@ -7,6 +7,13 @@ I studied Computer Science (Big Data) in Singapore, in the University of Wollong
 
 The model could show where a defect was, but someone still had to go and check the real part. That got me interested in robots that can do the checking themselves, and I plan to start a master's degree in AI or robotics in 2027.
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/glance-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/glance-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/glance-dark.svg">
+  <img src="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/glance-light.svg" width="100%" alt="Summary. Bachelor of Computer Science (Big Data) with Distinction, WAM 85.0 out of 100. Dean's Merit List 2023, top 5% of students in the faculty. 14 of 95 teams selected, Air Force AI hackathon 2026. Minister of Education Award, 2019 Korea Youth Startup Competition. Timeline: SIM diploma October 2021 to September 2022, University of Wollongong degree October 2022 to September 2024, Air Force service February 2025 to November 2026.">
+</picture>
+
 ### Projects
 
 **Aircraft part defect segmentation** (Air Force AI hackathon, team of four)<br>
