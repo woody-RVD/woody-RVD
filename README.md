@@ -1,11 +1,32 @@
-### Hi, I'm Wootaek Lim (Woody)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/header-light.svg" width="100%" alt="Wootaek Lim. Computer vision, working toward robot learning. A crack on an aircraft wing rib is outlined, and a robot arm goes to check it.">
+</picture>
 
-Computer science graduate from the University of Wollongong, getting ready for research in machine learning and robotics.
+I studied Computer Science (Big Data) in Singapore, in the University of Wollongong's programme at SIM. During my military service in the Korean Air Force, I joined an AI hackathon and trained a model that outlines defects in inspection images of aircraft parts.
 
-**Now**
-- Building ML foundations from the ground up: Python, calculus and linear algebra, then NumPy and PyTorch → [ml-foundations-2027](https://github.com/woody-RVD/ml-foundations-2027)
+The model could show where a defect was, but someone still had to go and check the real part. That got me interested in robots that can do the checking themselves, and I plan to start a master's degree in AI or robotics in 2027.
+
+### Projects
+
+**Aircraft part defect segmentation** (Air Force AI hackathon, team of four)<br>
+Trained a YOLO segmentation model, cut a training run from 12 hours to a few, and built the screen where an inspector checks and corrects each result. We were one of 14 teams selected from 95 for the preliminary round. The code is not public.
+
+**[Stock price prediction platform](https://github.com/woody-RVD/stock-price-prediction-platform)** (capstone project, team of five)<br>
+Worked on the LSTM model and built the backend that runs the forecasts and saves them in MySQL, plus the main and account pages.
+
+**[Credit score classification](https://github.com/woody-RVD/credit-score-classification-spark)** (group project, team of four)<br>
+Cleaned 100,000 messy records with PySpark and trained the logistic regression and decision tree models.
+
+**[Real estate listing system](https://github.com/woody-RVD/real-estate-listing-system)** (group project, team of six)<br>
+Built the property search, the listing form, and the admin screens in Java, wrote JUnit tests, and set up the CI/CD pipeline.
+
+### Now
+
+- Building ML foundations from the ground up in [ml-foundations-2027](https://github.com/woody-RVD/ml-foundations-2027): Python, calculus and linear algebra, then NumPy and PyTorch
 - Solving LeetCode problems in Python almost every day
+- Looking for a research internship in computer vision or robot learning in Korea. You can reach me on [LinkedIn](https://www.linkedin.com/in/wootaek-lim).
 
-**Tools:** Python, C++, Git, Google Colab
+### Tools
 
-**Contact:**  www.linkedin.com/in/wootaek-lim 
+`Python` `C++` `Java` `SQL` `TensorFlow` `Keras` `scikit-learn` `PySpark` `Ultralytics YOLO` `Flask` `MySQL` `Git`
