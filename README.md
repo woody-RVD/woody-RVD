@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/header-light.svg" width="100%" alt="Wootaek Lim. Computer vision, working toward robot learning. A crack on an aircraft wing rib is outlined, and a robot arm goes to check it.">
+  <img src="https://raw.githubusercontent.com/woody-RVD/woody-RVD/main/assets/header-light.svg" width="100%" alt="Wootaek Lim. Computer vision, working toward robot learning. A crack on an airplane's body is outlined, and a robot arm goes to check it.">
 </picture>
 
 I studied Computer Science (Big Data) in Singapore, in the University of Wollongong's programme at SIM. During my military service in the Korean Air Force, I joined an AI hackathon and trained a model that outlines defects in inspection images of aircraft parts.
